@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Lusaka Institute College | Professional Certificate Programs | Zambia</title>
+    <!-- Font Awesome 6 (free icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts: Inter & Poppins for modern professional look -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f4f7fc;
+            color: #0a2b33;
+            scroll-behavior: smooth;
+            padding-bottom: 85px; /* bottom nav spacing */
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 22px;
+        }
+
+        /* professional header / hero with Zambian vibe */
+        .hero {
+            background: linear-gradient(125deg, #00332e 0%, #1a6d5e 100%);
+            color: white;
+            padding: 2rem 0 2.5rem;
+            border-radius: 0 0 2rem 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+        }
+
+        .hero h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            letter-spacing: -0.3px;
+            margin-bottom: 0.5rem;
+        }
+
+        .hero .tagline {
+            font-size: 1rem;
+            opacity: 0.92;
+            font-weight: 500;
+            max-width: 550px;
+        }
+
+        .hero .badge {
+            background: rgba(255,215,130,0.2);
+            backdrop-filter: blur(6px);
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 0.5rem 1.2rem;
+            border-radius: 60px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-top: 1rem;
+        }
+
+        /* certificate highlight banner */
+        .accreditation-banner {
+            background: #ffffffea;
+            border-left: 6px solid #f4b942;
+            border-radius: 1rem;
+            padding: 1rem 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+            backdrop-filter: blur(2px);
+        }
+
+        .accreditation-banner i {
+            font-size: 2.2rem;
+            color: #e68a2e;
+        }
+
+        .cert-text {
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: #1e3a3a;
+            flex: 1;
+        }
+
+        /* section styles */
+        .section {
+            margin-bottom: 3rem;
+        }
+
+        .section-header {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin-bottom: 1.5rem;
+            border-bottom: 2px solid #dceaf0;
+            padding-bottom: 0.5rem;
+        }
+
+        .section-title {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: #1b5e4a;
+            letter-spacing: -0.2px;
+        }
+
+        .section-sub {
+            font-size: 0.8rem;
+            color: #4f7e6b;
+            font-weight: 500;
+        }
+
+        /* professional card grid */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+            gap: 1.6rem;
+        }
+
+        .program-card {
+            background: white;
+            border-radius: 1.25rem;
+            padding: 1.3rem 1.3rem 1.5rem;
+            transition: all 0.25s ease;
+            border: 1px solid #e2edf2;
+            box-shadow: 0 5px 12px rgba(0,0,0,0.02);
+        }
+
+        .program-card:hover {
+            transform: translateY(-5px);
+            border-color: #cbdbe0;
+            box-shadow: 0 20px 28px -12px rgba(0, 60, 50, 0.12);
+        }
+
+        .program-icon {
+            font-size: 2.2rem;
+            margin-bottom: 1rem;
+            color: #1f7a66;
+        }
+
+        .program-card h3 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .program-card p {
+            font-size: 0.85rem;
+            color: #2c4b42;
+            line-height: 1.4;
+            margin-bottom: 1rem;
+        }
+
+        .cert-badge {
+            background: #eef6f2;
+            padding: 0.2rem 0.7rem;
+            border-radius: 40px;
+            font-size: 0.7rem;
+            font-weight: 600;
+            color: #1f7a66;
+            display: inline-block;
+            letter-spacing: 0.3px;
+        }
+
+        .duration {
+            font-size: 0.7rem;
+            color: #6f8f82;
+            margin-top: 8px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        /* CTA enroll section */
+        .enroll-zone {
+            background: linear-gradient(110deg, #eef5f2 0%, #e0ece7 100%);
+            border-radius: 1.8rem;
+            padding: 2rem 1.8rem;
+            margin: 2.2rem 0 2rem;
+            text-align: center;
+            border: 1px solid #cbe2da;
+        }
+
+        .enroll-zone h2 {
+            font-size: 1.7rem;
+            font-weight: 700;
+            color: #124e41;
+        }
+
+        .btn-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            margin: 1.3rem 0 0.5rem;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #1a6d5e;
+            color: white;
+            padding: 0.8rem 1.8rem;
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: 0.2s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid #1a6d5e;
+            color: #1a6d5e;
+        }
+
+        .btn-outline:hover {
+            background: #1a6d5e;
+            color: white;
+        }
+
+        .btn:hover {
+            background: #0c5244;
+            transform: scale(1.02);
+        }
+
+        /* bottom navigation */
+        .bottom-nav {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(12px);
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 0.65rem 0.8rem 1rem;
+            box-shadow: 0 -6px 20px rgba(0, 0, 0, 0.05);
+            border-top: 1px solid #cfdfd9;
+            z-index: 1100;
+        }
+
+        .nav-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+            font-size: 0.7rem;
+            font-weight: 500;
+            color: #43665b;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .nav-item i {
+            font-size: 1.4rem;
+        }
+
+        .nav-item.active, .nav-item:hover {
+            color: #1a6d5e;
+        }
+
+        /* modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background-color: rgba(0, 20, 18, 0.7);
+            align-items: center;
+            justify-content: center;
+            z-index: 2000;
+        }
+
+        .modal-content {
+            background: white;
+            max-width: 90%;
+            width: 420px;
+            border-radius: 1.5rem;
+            padding: 2rem 1.6rem;
+            text-align: center;
+            box-shadow: 0 30px 45px rgba(0,0,0,0.2);
+            animation: fadeUp 0.2s ease;
+        }
+
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(20px);}
+            to { opacity: 1; transform: translateY(0);}
+        }
+
+        .modal-content input, .modal-content select {
+            width: 100%;
+            padding: 12px 14px;
+            margin: 10px 0;
+            border: 1px solid #cbdcd6;
+            border-radius: 60px;
+            font-size: 0.9rem;
+            background: #fff;
+        }
+
+        .close-modal {
+            background: #eef2ef;
+            color: #2b5e51;
+            margin-top: 6px;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.7rem;
+            padding: 1rem;
+            color: #6b9080;
+            border-top: 1px solid #dae9e3;
+            background: white;
+            margin-top: 1rem;
+        }
+
+        @media (max-width: 650px) {
+            .section-title { font-size: 1.4rem; }
+            .hero h1 { font-size: 1.6rem; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- HERO SECTION -->
+<div class="hero">
+    <div class="container">
+        <h1>🏛️ LUSAKA INSTITUTE COLLEGE</h1>
+        <div class="tagline">Zambia's Premier Online Certificate Institution — Medicine & Computer Science</div>
+        <div class="badge">
+            <i class="fas fa-certificate"></i> 100% Certificate Programs · Globally Recognized
+            <i class="fas fa-check-circle" style="margin-left: 8px;"></i>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <!-- Recognition banner -->
+    <div class="accreditation-banner">
+        <i class="fas fa-globe-africa"></i>
+        <div class="cert-text"><strong>🎓 Internationally Recognized Certificates</strong> — All programs issue verifiable digital certificates accepted by employers & institutions across Zambia, SADC, and global partners. Quality online education with practical skills.</div>
+        <i class="fas fa-award" style="font-size: 1.8rem;"></i>
+    </div>
+
+    <!-- MEDICINE CERTIFICATE PROGRAMS (full outline, Zambia relevant) -->
+    <div class="section">
+        <div class="section-header">
+            <div class="section-title"><i class="fas fa-stethoscope" style="margin-right: 10px;"></i> Medicine & Healthcare Certificates</div>
+            <div class="section-sub">Zambia workforce ready · Accredited short programs</div>
+        </div>
+        <div class="card-grid">
+            <div class="program-card">
+                <div class="program-icon"><i class="fas fa-hand-holding-heart"></i></div>
+                <h3>Certificate in Clinical Nursing Assistance</h3>
+                <p>Fundamentals of patient care, vital signs, hygiene, and nursing ethics. Ideal for healthcare assistants in Zambia.</p>
+                <span class="cert-badge">📜 6 Months | Certificate</span>
+                <div class="duration"><i class="far fa-clock"></i> Online + practical placement</div>
+            </div>
+            <div class="program-card">
+                <div class="program-icon"><i class="fas fa-capsules"></i></div>
+                <h3>Certificate in Community Health Worker</h3>
+                <p>Outreach, malaria prevention, maternal health, and nutrition. Designed for rural and urban community health.</p>
+                <span class="cert-badge">📜 4 Months | Certificate</span>
+                <div class="duration"><i class="fas fa-chalkboard-user"></i> Fully online</div>
+            </div>
+            <div class="program-card">
+                <div class="program-icon"><i class="fas fa-heartbeat"></i></div>
+                <h3>Certificate in Medical Office Administration</h3>
+                <p>Medical billing, patient scheduling, electronic records, and healthcare communication.</p>
+                <span class="cert-badge">📜 3 Months | Certificate</span>
+                <div class="duration"><i class="fas fa-laptop"></i> Virtual labs</div>
+            </div>
+            <div class="program-card">
+                <div class="program-icon"><i class="fas fa-lungs"></i></div>
+                <h3>Certificate in HIV/AIDS Counseling & Management</h3>
+                <p>Counseling skills, antiretroviral therapy basics, stigma reduction — vital for Zambia's health sector.</p>
+                <span class="cert-badge">📜 3 Months | Certificate</span>
+                <div class="duration"><i class="fas fa-certificate"></i> Internationally endorsed</div>
+            </div>
+            <div class="program-card">
+                <div class="program-icon"><i class="fas fa-baby-carriage"></i></div>
+                <h3>Certificate in Maternal & Child Health</h3>
+                <p>Prenatal care, safe delivery practices, child immunization, and postnatal support.</p>
+                <span class="cert-badge">📜 5 Months | Certificate</span>
+                <div class="duration"><i class="fas fa-graduation-cap"></i> Practical focus</div>
+            </div>
+            <div class="program-card">
+                <div class="program-icon"><i class="fas fa-microscope"></i></div>
+                <h3>Certificate in Public Health Surveillance</h3>
+                <p>Disease tracking, epidemiology basics, outbreak investigation — key for public health officers.</p>
+                <span class="cert-badge">📜 6 Months | Certificate</span>
+                <div class="duration"><i class="fas fa-chart-line"></i> Data-driven</div>
+            </div>
+        </div>
+        <p style="font-size:0.75rem; margin-top: 0.8rem; color:#457b6b;"><i class="fas fa-check-circle"></i> All medical certificates are aligned with Zambia Ministry of Health standards and include digital badges.</p>
+    </div>
+
+    <!-- COMPUTER SCIENCE CERTIFICATE PROGRAMS (complete outline) -->
+    <div class="section">
+        <div class="section-header">
+            <div class="section-title"><i class="fas fa-laptop-code"></i> Computer Science & IT Certificates</div>
+            <div class="section-sub">Tech skills for the digital economy – 100% online</div>
+        </div>
+        <div class="card-grid">
+            <div class="program-card">
+                <div class="program-icon"><i class="fab fa-python"></i></div>
+                <h3>Certificate in Python Programming</h3>
+                <p>Master Python fundamentals, data structures, and automation. Build real-world projects.</p>
+                <span class="cert-badge">📜 4 Months | Certificate</span>
+                <div class="duration"><i class="fas fa-code"></i> Hands-on coding</div>
+            </div>
+            <div class="program-card">
+                <div class="program-icon"><i class="fas fa-shield-alt"></i></div>
+                <h3>Certificate in Cybersecurity Essentials</h3>
+                <p>Network security, threat analysis, and ethical hacking basics. Prep for CompTIA Security+.</p>
+                <span class="cert-badge">📜 5 Months | Certificate</span>
+                <div class="duration"><i class="fas fa-lock"></i> Industry recognized</div>
+            </div>
+            <div class="program-card">
+                <div class="program-icon"><i class="fas fa-database"></i></div>
+                <h3>Certificate in Data Analytics</h3>
+                <p>SQL, Excel, Tableau, and data storytelling. In-demand for business intelligence roles.</p>
+                <span class="cert-badge">📜 4 Months | Certificate</span>
+                <div class="duration"><i class="fas fa-chart-pie"></i> Portfolio projects</div>
+            </div>
+            <div class="program-card">
+                <div class="program-icon"><i class="fab fa-js"></i></div>
+                <h3>Certificate in Full-Stack Web Dev</h3>
+                <p>HTML/CSS, JavaScript, React, Node.js. Build dynamic websites and applications.</p>
+                <span class="cert-badge">📜 6 Months | Certificate</span>
+                <div class="duration"><i class="fas fa-globe"></i> Capstone project</div>
+            </div>
+            <div class="program-card">
+                <div class="program-icon"><i class="fas fa-cloud-upload-alt"></i></div>
+                <h3>Certificate in Cloud Computing (AWS)</h3>
+                <p>Cloud fundamentals, AWS services, deployment & serverless architecture.</p>
+                <span class="cert-badge">📜 3 Months | Certificate</span>
+                <div class="duration"><i class="fas fa-cloud"></i> Practical labs</div>
+            </div>
+            <div class="program-card">
+                <div class="program-icon"><i class="fas fa-mobile-alt"></i></div>
+                <h3>Certificate in Mobile App Development</h3>
+                <p>Flutter & Dart, cross-platform apps, UI/UX fundamentals. Launch your own app.</p>
+                <span class="cert-badge">📜 5 Months | Certificate</span>
+                <div class="duration"><i class="fab fa-android"></i> iOS & Android</div>
+            </div>
+        </div>
+        <p style="font-size:0.75rem; margin-top: 0.5rem; color:#457b6b;"><i class="fas fa-certificate"></i> All CS certificates include internationally recognized digital credentials and access to career support.</p>
+    </div>
+
+    <!-- More Zambia relevant certificate programs : Medicine + CS extended list -->
+    <div class="section">
+        <div class="section-header">
+            <div class="section-title"><i class="fas fa-plus-circle"></i> Additional Specialized Certificates (Zambia Focus)</div>
+            <div class="section-sub">Short courses · High employability</div>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 0.5rem;">
+            <span style="background:#eef3f0; padding:0.4rem 1rem; border-radius:40px; font-size:0.8rem;"><i class="fas fa-tachometer-alt"></i> Certificate in Health Informatics</span>
+            <span style="background:#eef3f0; padding:0.4rem 1rem; border-radius:40px; font-size:0.8rem;"><i class="fas fa-hand-holding-usd"></i> Certificate in Pharmaceutical Supply Chain</span>
+            <span style="background:#eef3f0; padding:0.4rem 1rem; border-radius:40px; font-size:0.8rem;"><i class="fas fa-robot"></i> Certificate in AI Fundamentals</span>
+            <span style="background:#eef3f0; padding:0.4rem 1rem; border-radius:40px; font-size:0.8rem;"><i class="fas fa-network-wired"></i> Certificate in Networking (Cisco)</span>
+            <span style="background:#eef3f0; padding:0.4rem 1rem; border-radius:40px; font-size:0.8rem;"><i class="fas fa-chalkboard"></i> Certificate in Digital Teaching</span>
+        </div>
+        <p style="margin-top: 1rem; font-size: 0.85rem;"><i class="fas fa-map-marker-alt"></i> <strong>Available across Zambia (Lusaka, Ndola, Kitwe, Livingstone) – 100% online with live sessions & recorded lectures.</strong></p>
+    </div>
+
+    <!-- Enroll & classes CTA section -->
+    <div class="enroll-zone">
+        <h2>✨ Enroll in a Certificate Program Today</h2>
+        <p>Join hundreds of Zambian professionals upgrading their skills. Flexible monthly intakes, affordable fees, and internationally recognized certificates. Access live classes, recorded content, and 1-on-1 mentorship.</p>
+        <div class="btn-group">
+            <button class="btn" id="openEnrollBtn"><i class="fas fa-user-plus"></i> Enroll Now</button>
+            <button class="btn btn-outline" id="openClassesBtn"><i class="fas fa-calendar-week"></i> View Upcoming Classes</button>
+        </div>
+        <p style="font-size: 0.75rem; margin-top: 1rem;"><i class="fas fa-globe"></i> Next cohort: May 15, 2026 | Scholarships available for qualifying students</p>
+    </div>
+</div>
+
+<!-- Bottom navigation menu -->
+<div class="bottom-nav">
+    <a href="#" class="nav-item" data-nav="home"><i class="fas fa-home"></i><span>Home</span></a>
+    <a href="#" class="nav-item" data-nav="programs"><i class="fas fa-book-open"></i><span>Programs</span></a>
+    <a href="#" class="nav-item" data-nav="enroll"><i class="fas fa-edit"></i><span>Enroll</span></a>
+    <a href="#" class="nav-item" data-nav="classes"><i class="fas fa-video"></i><span>Classes</span></a>
+    <a href="#" class="nav-item" data-nav="contact"><i class="fas fa-headset"></i><span>Support</span></a>
+</div>
+
+<!-- MODAL: Enrollment -->
+<div id="enrollModal" class="modal">
+    <div class="modal-content">
+        <i class="fas fa-certificate" style="font-size: 2.8rem; color:#1a6d5e;"></i>
+        <h3>Apply for Certificate Program</h3>
+        <p style="margin: 5px 0;">Get a recognized certificate from Lusaka Institute College.</p>
+        <input type="text" placeholder="Full Name" id="studentName">
+        <input type="email" placeholder="Email Address" id="studentEmail">
+        <select id="programSelect">
+            <option value="">Select a certificate program</option>
+            <option>Certificate in Clinical Nursing Assistance</option>
+            <option>Certificate in Community Health Worker</option>
+            <option>Certificate in Medical Office Administration</option>
+            <option>Certificate in HIV/AIDS Counseling & Management</option>
+            <option>Certificate in Python Programming</option>
+            <option>Certificate in Cybersecurity Essentials</option>
+            <option>Certificate in Data Analytics</option>
+            <option>Certificate in Full-Stack Web Dev</option>
+        </select>
+        <button class="btn" id="submitEnrollment" style="width:100%; justify-content:center;">Request Info & Enroll</button>
+        <button class="btn close-modal" style="background:#eef2ef; color:#1e5b4c;">Cancel</button>
+        <p class="cert-text" style="font-size:0.7rem; margin-top: 12px;">🎓 Internationally recognized certificate upon completion</p>
+    </div>
+</div>
+
+<!-- MODAL: Upcoming Classes -->
+<div id="classesModal" class="modal">
+    <div class="modal-content">
+        <i class="fas fa-chalkboard" style="font-size: 2.4rem; color:#1f7a66;"></i>
+        <h3>Live Online Classes Schedule</h3>
+        <ul style="text-align: left; margin: 1rem 0; list-style: none;">
+            <li><i class="fas fa-clock"></i> <strong>Medicine Certificates:</strong> Mon & Wed 17:00 CAT</li>
+            <li><i class="fas fa-clock"></i> <strong>Computer Science:</strong> Tue & Thu 18:00 CAT</li>
+            <li><i class="fas fa-sync-alt"></i> <strong>Weekend workshops:</strong> Saturdays 10:00 CAT (Recordings available)</li>
+            <li><i class="fas fa-mobile-alt"></i> Access via Zoom + LMS dashboard</li>
+        </ul>
+        <p><i class="fas fa-certificate"></i> All classes recorded. Study at your own pace.</p>
+        <button class="btn close-modal" style="background:#1a6d5e;">Got it</button>
+    </div>
+</div>
+
+<script>
+    // Modal handling
+    const enrollModal = document.getElementById('enrollModal');
+    const classesModal = document.getElementById('classesModal');
+    const openEnroll = document.getElementById('openEnrollBtn');
+    const openClasses = document.getElementById('openClassesBtn');
+    const closeButtons = document.querySelectorAll('.close-modal');
+
+    function showModal(modal) { if(modal) modal.style.display = 'flex'; }
+    function hideModal(modal) { if(modal) modal.style.display = 'none'; }
+
+    openEnroll.addEventListener('click', (e) => {
+        e.preventDefault();
+        showModal(enrollModal);
+    });
+    openClasses.addEventListener('click', (e) => {
+        e.preventDefault();
+        showModal(classesModal);
+    });
+
+    closeButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+            hideModal(enrollModal);
+            hideModal(classesModal);
+        });
+    });
+    window.addEventListener('click', (e) => {
+        if(e.target === enrollModal) hideModal(enrollModal);
+        if(e.target === classesModal) hideModal(classesModal);
+    });
+
+    // Enrollment submission mock
+    const submitEnroll = document.getElementById('submitEnrollment');
+    if(submitEnroll){
+        submitEnroll.addEventListener('click', () => {
+            const name = document.getElementById('studentName').value.trim();
+            const email = document.getElementById('studentEmail').value.trim();
+            const program = document.getElementById('programSelect').value;
+            if(!name || !email || !program){
+                alert('Please fill your name, email, and select a certificate program.');
+                return;
+            }
+            alert(`✅ Thank you ${name}! An admission advisor will contact you within 24h regarding ${program}.\n\nYour certificate journey at Lusaka Institute College begins now. International recognition guaranteed.`);
+            hideModal(enrollModal);
+            document.getElementById('studentName').value = '';
+            document.getElementById('studentEmail').value = '';
+            document.getElementById('programSelect').value = '';
+        });
+    }
+
+    // bottom nav interactive with active & scroll behavior
+    const navLinks = document.querySelectorAll('.nav-item');
+    function removeActive(){ navLinks.forEach(link => link.classList.remove('active')); }
+    navLinks.forEach(link => {
+        link.addEventListener('click', (e) => {
+            e.preventDefault();
+            const navType = link.getAttribute('data-nav');
+            removeActive();
+            link.classList.add('active');
+            switch(navType){
+                case 'home': window.scrollTo({ top: 0, behavior: 'smooth' }); break;
+                case 'programs': document.querySelector('.section').scrollIntoView({ behavior: 'smooth', block: 'start' }); break;
+                case 'enroll': document.querySelector('.enroll-zone').scrollIntoView({ behavior: 'smooth', block: 'center' }); break;
+                case 'classes': showModal(classesModal); break;
+                case 'contact': alert("📞 LUSAKA INSTITUTE COLLEGE SUPPORT\n\n📍 Lusaka, Zambia | +260 971127830\n📧 certificates@lusakacollege.edu.zm\n🕒 Live chat Mon-Fri 8am-5pm\n\nWe offer full student support for all certificate programs."); break;
+                default: break;
+            }
+        });
+    });
+    // set home active initially
+    document.querySelector('.nav-item[data-nav="home"]').classList.add('active');
+</script>
+
+<footer>
+    <i class="fas fa-certificate"></i> Lusaka Institute College — Authorized Certificate Provider | Medicine & Computer Science programs | Internationally recognized credentials | Quality online education since 2012
+</footer>
+</body>
+</html>
